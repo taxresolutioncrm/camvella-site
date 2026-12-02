@@ -53,7 +53,11 @@ for (const {from,href} of pendingLinks) {
   const pathname = href.split(/[?#]/,1)[0]
   if (!pathname) continue
   const dest = decodeURIComponent(pathname).replace(/^\/+/, '')
-  const candidate = dest.endsWith('/') ? dest + 'index.html' : dest + '/index.html'
+  const candidate = dest === ''
+    ? 'index.html'
+    : dest.endsWith('/')
+      ? dest + 'index.html'
+      : dest + '/index.html'
   if (!generatedFiles.has(candidate) && !generatedFiles.has(dest)) {
     auditWarnings.push(`${from}: broken internal link ${href}`)
   }
