@@ -1,18 +1,20 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
+import FeaturePhotoHero from '../../components/FeaturePhotoHero.astro'
 ---
 <BaseLayout
   title="HOA Board Portal Software | Camvella"
   description="HOA board management software with meeting agendas, resolutions, printable meeting packets, minutes and role-aware financial reporting."
 >
-  <div style="padding-top: calc(64px + var(--space-16)); padding-bottom: var(--space-8); background: var(--clr-navy); color: white;">
-    <div class="container">
-      <p style="font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--clr-amber-light); margin-bottom: var(--space-3);">Board Portal</p>
-      <h1 style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -0.03em; max-width: 22ch; margin-bottom: var(--space-5); line-height: 1.1;">No more spreadsheets emailed before board meetings.</h1>
-      <p style="font-size: var(--text-lg); color: rgba(255 255 255 / 0.75); max-width: 52ch; margin-bottom: var(--space-8); line-height: 1.65;">Board meeting management, resolutions, minutes, and live financial reports — in one portal your board members can access from any device.</p>
-      <a href="/demo" class="btn btn--primary btn--lg" data-event="feature_page_cta_click">Book a Demo</a>
-    </div>
-  </div>
+  <FeaturePhotoHero
+    eyebrow="Board Portal"
+    heading="No more spreadsheets emailed before board meetings."
+    description="Board meeting management, resolutions, minutes, and live financial reports — in one portal your board members can access from any device."
+    imageSrc="https://images.unsplash.com/photo-1769740333462-9a63bfa914bc?auto=format&fit=crop&w=1100&q=82"
+    imageAlt="People meeting around a conference table to discuss decisions and review documents"
+    caption="A clearer picture for every board meeting."
+  />
+
   <section class="section">
     <div class="container">
       <div class="feature-grid">
