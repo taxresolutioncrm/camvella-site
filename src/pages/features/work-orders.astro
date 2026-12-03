@@ -1,18 +1,20 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro'
+import FeaturePhotoHero from '../../components/FeaturePhotoHero.astro'
 ---
 <BaseLayout
   title="HOA Work Order & Maintenance Software | Camvella"
   description="HOA maintenance and work order management. Submit, assign, track, and close maintenance requests from one place — with vendor tracking and photo documentation."
 >
-  <div style="padding-top: calc(64px + var(--space-16)); padding-bottom: var(--space-8); background: var(--clr-navy); color: white;">
-    <div class="container">
-      <p style="font-size: var(--text-xs); font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--clr-amber-light); margin-bottom: var(--space-3);">Work Orders & Maintenance</p>
-      <h1 style="font-size: clamp(2rem, 4vw, 3rem); font-weight: 800; letter-spacing: -0.03em; max-width: 22ch; margin-bottom: var(--space-5); line-height: 1.1;">From submitted to closed — without the follow-up chaos.</h1>
-      <p style="font-size: var(--text-lg); color: rgba(255 255 255 / 0.75); max-width: 52ch; margin-bottom: var(--space-8); line-height: 1.65;">Work orders that know their status, their vendor, and their history. No more "who's handling the pool pump?" answered by searching email.</p>
-      <a href="/demo" class="btn btn--primary btn--lg" data-event="feature_page_cta_click">Book a Demo</a>
-    </div>
-  </div>
+  <FeaturePhotoHero
+    eyebrow="Work Orders &amp; Maintenance"
+    heading="From submitted to closed — without the follow-up chaos."
+    description="Work orders that know their status, their vendor, and their history. No more “who's handling the pool pump?” answered by searching email."
+    imageSrc="https://images.unsplash.com/photo-1778465031055-4cef679a389f?auto=format&fit=crop&w=1100&q=82"
+    imageAlt="Two tradespeople working on a residential roof during a maintenance project"
+    caption="Maintenance work, tracked from start to finish."
+  />
+
   <section class="section">
     <div class="container">
       <div class="feature-grid">
