@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "astro dev",
-    "build": "node scripts/audit-editorial-images.mjs && node scripts/check-feature-photo-heroes.mjs && astro build && node scripts/generate-sitemap.mjs && node scripts/validate-seo.mjs",
+    "build": "node scripts/audit-editorial-images.mjs && node scripts/check-feature-photo-heroes.mjs && astro build && node scripts/validate-built-feature-photos.mjs && node scripts/generate-sitemap.mjs && node scripts/validate-seo.mjs",
     "preview": "astro preview",
     "audit:images": "node scripts/audit-editorial-images.mjs"
   },
